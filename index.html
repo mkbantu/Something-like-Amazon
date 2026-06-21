@@ -3,44 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style/style.css">
+
     <title>Amazon-E-commerce</title>
 </head>
 <body>
     <header>
-        <h1>Amazon-E-commerce</h1>
-        <div>
+        <div class="logo">
+          <a href="index.html"><img src="image/Amazon-Logo-White-PNG-Photos.png" alt="Amazon Logo" class="progess"></a>
+        </div>
+
+        <div class="search-bar">
             <input type="text" placeholder="Search for products...">
-            <button>Search</button>
+            <button>&#128269;</button>
         </div>
-        <div>
-            <button><a href="login.html"><img src="login-icon.png" class="progess"></a></button>
-            <button><a href="login.html"><img src="login-icon.png" class="progess"></a></button>
+
+        <div class="login-cart">
+            <button><a href="login.html">&#128100;</a></button>
+            <button><a href="cart.html">&#128722;</a></button>
         </div>
+
     </header>
-    <div>
-        <div><p>Welcome to Amazon-E-commerce!</p></div>
+    <div class="main-content">
+        <div class="slogan" ><p>Welcome to Amazon-E-commerce!</p></div>
+        <div class="product-list">
         
-        <div class="cart">
-         <div><img src="product-image.jpg" alt="Product Image"></div>
-         <div><p>product name</p></div>
-         <div><p>product price</p></div>
-            <div><button>Add to Cart</button></div>
-        </div>
+         <div class="cart">
+         <div class="cart-image"><img src="image/shoe1.jpg" alt="Shoe 1" class="cart-image"></div>
+         <div class="product-name"><p>Running Shoe</p></div>
+         <div class="product-price"><p>$49.99</p></div>
+            <div class="product-order-button"><button>Add to Cart</button></div>
+         </div>
 
          <div class="cart">
-         <div><img src="product-image.jpg" alt="Product Image"></div>
-         <div><p>product name</p></div>
-         <div><p>product price</p></div>
-            <div><button>Add to Cart</button></div>
-        </div>
+         <div class="cart-image"><img src="image/shoe2.jpg" alt="Shoe 2" class="cart-image"></div>
+         <div class="product-name"><p>Sport Sneaker</p></div>
+         <div class="product-price"><p>$64.99</p></div>
+            <div class="product-order-button"><button>Add to Cart</button></div>
+         </div>
 
          <div class="cart">
-         <div><img src="product-image.jpg" alt="Product Image"></div>
-         <div><p>product name</p></div>
-         <div><p>product price</p></div>
-            <div><button>Add to Cart</button></div>
-       
-
+         <div class="cart-image"><img src="image/shoe3.jpg" alt="Shoe 3" class="cart-image"></div>
+         <div class="product-name"><p>Casual Shoe</p></div>
+         <div class="product-price"><p>$39.99</p></div>
+            <div class="product-order-button"><button>Add to Cart</button></div>
+        </div>
         </div>
     </div>
 
